@@ -1,0 +1,153 @@
+body{
+    background-color: #EFE1B5;
+    font-family: "RooneySans-Regular";
+}
+
+
+
+.top-line {
+display: flex;
+flex-direction: row;
+position: absolute;
+left: 100px;
+background-color: transparent;
+}
+
+.top-line div {
+   background-color: rgba(205, 184, 133, 0.5);
+    width: 50px;
+    height: 50px;
+    margin: 3px;
+  border-radius: 15px;
+  color: #6E5034;
+  font-weight: 900;
+}
+
+.top-line div p{
+  position: relative;
+  left: 20px;
+  bottom: 2px;
+}
+
+.middle-line {
+top: 60px;
+display: flex;
+flex-direction: row;
+position: absolute;
+left: 125px;
+background-color: transparent;
+}
+
+.middle-line div {
+   background-color: rgba(205, 184, 133, 0.5);
+    width: 50px;
+    height: 50px;
+    margin: 3px;
+  border-radius: 15px;
+  color: #6E5034;
+  font-weight: 900;
+}
+
+.middle-line div p{
+  position: relative;
+  left: 20px;
+  bottom: 2px;
+}
+
+.last-line {
+top: 120px;
+display: flex;
+flex-direction: row;
+position: absolute;
+left: 150px;
+background-color: transparent;
+}
+
+.last-line div {
+   background-color: rgba(205, 184, 133, 0.5);
+    width: 50px;
+    height: 50px;
+    margin: 3px;
+  border-radius: 15px;
+  color: #6E5034;
+  font-weight: 900;
+}
+
+.last-line div p{
+  position: relative;
+  left: 20px;
+  bottom: 2px;
+}
+
+.keyboard {
+  position: relative;
+  top: 375px;
+margin-left: 225px;
+}
+
+.But {
+  width: 300px;
+  height: 50px;
+  background-color: #6E5034;
+  border: none;
+  font-family: "RooneySans-Regular";
+  font-weight: 900;
+  color: #EFE1B5;
+  border-radius: 10px;
+  font-size: 17px;
+  position: relative;
+  top: 560px;
+  margin-left: 525px;
+  cursor: pointer;
+}
+
+.con{
+  position: relative;
+  top: 75px;
+  margin-left: 210px;
+  font-size: 55px;
+  font-weight: 900;
+  color: #6e5034;
+}
+
+.wpm{
+  font-weight: 900;
+  color: #6e5034;
+  position: relative;
+  bottom: 305px;
+  margin-left: 10px;
+}
+
+.acc{
+  font-weight: 900;
+  color: #6e5034;
+  margin-left: 90px;
+  bottom: 341px;
+  position: relative;
+}
+
+/* visual effect for a pressed key */
+.top-line div.active,
+.middle-line div.active,
+.last-line div.active {
+  transform: translateY(3px) scale(0.98);
+  background-color: rgba(110, 80, 52, 0.95); /* darker */
+  color: #EFE1B5;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.12) inset;
+  transition: transform 80ms ease, background-color 80ms ease;
+}
+
+.con span {
+  opacity: 0.50;
+  transition: opacity 0.15s;
+}
+
+.error {
+  font-size: 45px;
+  margin-left: 210px;
+  position: relative;
+  top: 30px;
+  font-weight: 900;
+  color: red;
+  height: 50px; /* keeps space so screen doesn't jump */
+}
